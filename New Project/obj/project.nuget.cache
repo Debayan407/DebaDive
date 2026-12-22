@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Z1QaJL/qHQMHiAAqzSGbUvXWPGxBkUXnEc0A0ytK7V1V+7Tb4g7N0Tw02CmbfYCJz2iL+1WlTm7tgN8vmdb/0w==",
+  "success": true,
+  "projectFilePath": "D:\\New Project\\New Project.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\system.speech\\6.0.0\\system.speech.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,18 @@
+D:\New Project\bin\Debug\net6.0-windows\New Project.exe
+D:\New Project\bin\Debug\net6.0-windows\New Project.deps.json
+D:\New Project\bin\Debug\net6.0-windows\New Project.runtimeconfig.json
+D:\New Project\bin\Debug\net6.0-windows\New Project.dll
+D:\New Project\bin\Debug\net6.0-windows\New Project.pdb
+D:\New Project\obj\Debug\net6.0-windows\New Project.csproj.AssemblyReference.cache
+D:\New Project\obj\Debug\net6.0-windows\New Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\New Project\obj\Debug\net6.0-windows\New Project.AssemblyInfoInputs.cache
+D:\New Project\obj\Debug\net6.0-windows\New Project.AssemblyInfo.cs
+D:\New Project\obj\Debug\net6.0-windows\New Project.csproj.CoreCompileInputs.cache
+D:\New Project\obj\Debug\net6.0-windows\New Project.dll
+D:\New Project\obj\Debug\net6.0-windows\refint\New Project.dll
+D:\New Project\obj\Debug\net6.0-windows\New Project.pdb
+D:\New Project\obj\Debug\net6.0-windows\New Project.genruntimeconfig.cache
+D:\New Project\obj\Debug\net6.0-windows\ref\New Project.dll
+D:\New Project\bin\Debug\net6.0-windows\System.Speech.dll
+D:\New Project\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Speech.dll
+D:\New Project\obj\Debug\net6.0-windows\New Project.csproj.CopyComplete

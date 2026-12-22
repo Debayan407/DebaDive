@@ -1,0 +1,8 @@
+Remaining integrations
+- Automatic takeover when the user moves the mouse or types
+- Custom instructions
+- Mouse speed control
+- Configurable hotkeys, including Esc twice to stop
+- Richer annotations and drawing: freehand paths, colors, selective erasing
+- Multiple-display capture and control
+- Full interactive voice audio and spoken responses
